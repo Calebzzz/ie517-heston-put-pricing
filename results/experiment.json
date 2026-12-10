@@ -1,0 +1,126 @@
+{
+  "choices": {
+    "MLP / Direct": {
+      "trial": 4,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64,
+          64
+        ],
+        "learning_rate_init": 0.003,
+        "alpha": 0.001
+      },
+      "validation_rmse": 0.032542242563651076,
+      "best_epoch": 201
+    },
+    "MLP / Premium": {
+      "trial": 5,
+      "parameters": {
+        "hidden_layer_sizes": [
+          128,
+          128
+        ],
+        "learning_rate_init": 0.001,
+        "alpha": 0.0001
+      },
+      "validation_rmse": 0.01617158198206945,
+      "best_epoch": 144
+    },
+    "Random Forest / Direct": {
+      "trial": 7,
+      "parameters": {
+        "n_estimators": 240,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "validation_rmse": 0.2319868566512007,
+      "best_epoch": null
+    },
+    "Random Forest / Premium": {
+      "trial": 7,
+      "parameters": {
+        "n_estimators": 240,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "validation_rmse": 0.08118249531751891,
+      "best_epoch": null
+    },
+    "XGBoost / Direct": {
+      "trial": 6,
+      "parameters": {
+        "n_estimators": 650,
+        "max_depth": 3,
+        "learning_rate": 0.1
+      },
+      "validation_rmse": 0.12762657307190461,
+      "best_epoch": null
+    },
+    "XGBoost / Premium": {
+      "trial": 7,
+      "parameters": {
+        "n_estimators": 650,
+        "max_depth": 6,
+        "learning_rate": 0.05
+      },
+      "validation_rmse": 0.05810174878777831,
+      "best_epoch": null
+    }
+  },
+  "comparisons": [
+    {
+      "model": "MLP",
+      "rmse_reduction_pct": 44.69911109066533,
+      "ci95": [
+        36.87954740730954,
+        52.107258300783585
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "rmse_reduction_pct": 62.57713764094716,
+      "ci95": [
+        57.98173522914758,
+        66.94885860043703
+      ]
+    },
+    {
+      "model": "XGBoost",
+      "rmse_reduction_pct": 54.36906849104961,
+      "ci95": [
+        49.03662494806848,
+        59.65298087521131
+      ]
+    }
+  ],
+  "cutoffs": [
+    0.06753303146583356,
+    0.40855938012819176
+  ],
+  "train_zero_premium": 0,
+  "train_near_zero": 716,
+  "feller_violations": 0,
+  "exact_input_duplicates": 0,
+  "split_sizes": [
+    6000,
+    2000,
+    2000
+  ],
+  "seeds": [
+    42,
+    101,
+    517
+  ],
+  "tuning_trials_per_arm": 8,
+  "timing_batch": 1000,
+  "timing_repeats": 7,
+  "hardware": "Apple M1",
+  "platform": "macOS-14.7.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.13",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1"
+  }
+}

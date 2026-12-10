@@ -1,0 +1,4 @@
+model,trial,validation_eu_rmse,fit_seconds,best_epoch,parameters
+MLP,4,0.035745757189046136,7.369105208985275,220.0,"{""hidden_layer_sizes"": [64, 64], ""learning_rate_init"": 0.003, ""alpha"": 0.001}"
+Random Forest,7,0.2518476539717328,5.316081833007047,,"{""n_estimators"": 240, ""max_depth"": null, ""min_samples_leaf"": 1}"
+XGBoost,6,0.1425202201655004,0.22286441700998694,,"{""n_estimators"": 650, ""max_depth"": 3, ""learning_rate"": 0.1}"

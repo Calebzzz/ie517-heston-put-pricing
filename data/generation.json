@@ -1,0 +1,29 @@
+{
+  "quantlib": "1.44",
+  "date": "2026-11-16",
+  "grid": [
+    100,
+    100,
+    50
+  ],
+  "fine_grid": [
+    160,
+    160,
+    80
+  ],
+  "reference_grid": [
+    240,
+    240,
+    120
+  ],
+  "pilot_size": 60,
+  "pilot_seed": 517,
+  "data_seed": 2026,
+  "workers": 8,
+  "production_rows": 10000,
+  "seconds": 380.93773058301304,
+  "negative_raw_premiums": 0,
+  "raw_below_intrinsic": 418,
+  "corrected_labels": 418,
+  "max_correction": 0.006445332497275302
+}
